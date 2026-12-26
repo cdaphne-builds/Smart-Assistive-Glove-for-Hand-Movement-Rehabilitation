@@ -93,7 +93,7 @@ The project follows the architecture:
 - Worked on hardware assembly and integration.
 - Integrated the ESP32 with the MPU6050 motion sensor and Force Sensitive Resistor.
 - Worked on connecting the motor driver, relay module, air pump and solenoid valves.
-- Contributed to hardware testing and troubleshooting.
+- Contributed to hardware testing.
 
 ## 10. Project Images
 
