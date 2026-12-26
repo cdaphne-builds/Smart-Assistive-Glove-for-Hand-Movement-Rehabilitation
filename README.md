@@ -69,13 +69,14 @@ The project follows the architecture:
 ## 7. Working Principle
 
 1. The MPU6050 captures hand movement data.
-2. The ESP32 calculates the hand movement angle using sensor readings.
-3. Hand movement is classified into three states: Straight, Half Folded and Full Folded.
-4. The Force Sensitive Resistor provides pressure readings for monitoring.
+2. The ESP32 processes the sensor readings and calculates the hand movement angle.
+3. Hand movement is classified into three states: Straight, Half Folded and Fully Folded. The corresponding bend percentage is displayed on the web dashboard.
+4. The Force Sensitive Resistor measures applied pressure, and its readings are displayed on the dashboard.
 5. The ESP32 controls the air pump through the L298N motor driver.
 6. The relay module controls the solenoid valve arrangement for air supply and release.
-7. Sensor information is transmitted over Wi-Fi to the web dashboard.
-
+7. The web dashboard provides four operating modes: AUTO, HOLD, INFLATE and DEFLATE.
+8. Sensor information is transmitted over Wi-Fi for real-time monitoring and control.
+   
 ## 8. Key Features
 
 - Real-time hand movement monitoring.
