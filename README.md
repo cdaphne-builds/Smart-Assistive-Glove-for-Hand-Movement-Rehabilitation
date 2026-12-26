@@ -91,9 +91,19 @@ The project follows the architecture:
 
 ### Hardware Prototype
 
+![Hardware Prototype](Hardware-Prototype.jpeg)
+
 
 
 ### Hardware Prototype with Web Dashboard
+
+![Hardware with Dashboard](Hardware-Prototype-with-Web Dashboard.jpeg)
+
+
+### Web Dashboard
+
+![Web Dashboard](Web Dashboard.jpeg)
+
 
 
 
