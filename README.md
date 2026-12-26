@@ -87,7 +87,14 @@ The project follows the architecture:
 - Pressure monitoring.
 - Mobile-friendly dashboard interface.
 
-## 9. Project Images
+## 9. My Contribution
+
+- Worked on hardware assembly and integration.
+- Integrated the ESP32 with the MPU6050 motion sensor and Force Sensitive Resistor.
+- Worked on connecting the motor driver, relay module, air pump and solenoid valves.
+- Contributed to hardware testing and troubleshooting.
+
+## 10. Project Images
 
 ### Hardware Prototype
 
@@ -107,12 +114,12 @@ The project follows the architecture:
 
 
 
-## 10. Project Information
+## 11. Project Information
 
 - **Project Type:** Final Year Major Project
 - **Institution:** East Point College of Engineering and Technology
 - **Project Status:** Completed Academic Prototype
 
-## 11. Disclaimer
+## 12. Disclaimer
 
 This project is an academic prototype developed for educational and rehabilitation research purposes. It is not a certified medical device and is not intended to replace professional medical rehabilitation equipment.
